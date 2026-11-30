@@ -1,5 +1,5 @@
 ---
-title: Izgara Oslo
+title: Izgara
 categories: [kebab]
 bydel: sentrum
 address: "Brugata 3, 0186 Oslo"
