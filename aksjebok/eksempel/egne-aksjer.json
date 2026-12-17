@@ -1,0 +1,7 @@
+[
+  {"type": "fullmakt", "dato": "2026-01-10", "fullmakt": {"id": "EGNE-2026", "type": "egne_aksjer",
+    "beslutningsdato": "2026-01-05", "utloper": "2027-06-30", "maks_palydende": 5000, "min_pris": 0.5, "maks_pris": 5}},
+  {"type": "overdragelse", "dato": "2026-02-01", "overdragelse": {"fra": "kari", "til": "selskapet",
+    "aksjer": "250001-260000", "grunnlag": "salg", "vederlag_per_aksje": 2.5, "fullmakt": "EGNE-2026",
+    "forkjopsrett": {"status": "frafalt", "merknad": "Alle aksjeeiere har skriftlig gitt avkall"}}}
+]

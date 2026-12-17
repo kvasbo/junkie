@@ -1,0 +1,190 @@
+{
+  "format": "aksjebok/v1",
+  "selskap": {
+    "navn": "Eksempel AS",
+    "orgnr": "999999999"
+  },
+  "aksjeeiere": [
+    {
+      "id": "ola",
+      "type": "person",
+      "navn": "Ola Nordmann",
+      "fodselsdato": "1980-05-17",
+      "digital_adresse": "ola@example.no",
+      "adresse": "Storgata 1, 0155 Oslo"
+    },
+    {
+      "id": "kari",
+      "type": "person",
+      "navn": "Kari Nordmann",
+      "fodselsdato": "1982-03-01",
+      "digital_adresse": "kari@example.no",
+      "adresse": "Storgata 1, 0155 Oslo"
+    },
+    {
+      "id": "holding",
+      "type": "selskap",
+      "navn": "Åsen Holding AS",
+      "orgnr": "988777668",
+      "digital_adresse": "post@holding.example",
+      "adresse": "Kaia 2, 5003 Bergen"
+    }
+  ],
+  "transaksjoner": [
+    {
+      "nr": 1,
+      "type": "stiftelse",
+      "dato": "2025-01-10",
+      "stiftelse": {
+        "palydende": 1,
+        "vedtekter": {
+          "samtykke_kreves": true,
+          "forkjopsrett": true,
+          "pant_tillatt": true
+        },
+        "tegninger": [
+          {
+            "aksjeeier": "ola",
+            "antall": 20000,
+            "kurs": 1,
+            "aksjer": "1-20000"
+          },
+          {
+            "aksjeeier": "kari",
+            "antall": 10000,
+            "kurs": 1,
+            "aksjer": "20001-30000"
+          }
+        ]
+      }
+    },
+    {
+      "nr": 2,
+      "type": "fondsemisjon",
+      "dato": "2025-06-20",
+      "fondsemisjon": {
+        "beslutningsdato": "2025-06-10",
+        "nye_aksjer": {
+          "nye": 1,
+          "per": 5
+        },
+        "tildelinger": [
+          {
+            "aksjeeier": "ola",
+            "antall": 4000,
+            "aksjer": "30001-34000"
+          },
+          {
+            "aksjeeier": "kari",
+            "antall": 2000,
+            "aksjer": "34001-36000"
+          }
+        ]
+      }
+    },
+    {
+      "nr": 3,
+      "type": "splitt",
+      "dato": "2025-07-01",
+      "splitt": {
+        "beslutningsdato": "2025-06-15",
+        "faktor": 10
+      }
+    },
+    {
+      "nr": 4,
+      "type": "pant",
+      "dato": "2025-08-01",
+      "pant": {
+        "id": "BANK-1",
+        "eier": "kari",
+        "aksjer": "200001-250000",
+        "panthaver": {
+          "navn": "Eksempelbanken ASA",
+          "orgnr": "977666554",
+          "adresse": "Bankveien 1, 0150 Oslo"
+        }
+      }
+    },
+    {
+      "nr": 5,
+      "type": "overdragelse",
+      "dato": "2025-11-20",
+      "overdragelse": {
+        "fra": "ola",
+        "til": "holding",
+        "aksjer": "1-50000",
+        "grunnlag": "salg",
+        "avtaledato": "2025-09-01",
+        "meldt": "2025-09-02",
+        "vederlag_per_aksje": 0.4,
+        "samtykke": {
+          "status": "ansett_gitt"
+        },
+        "forkjopsrett": {
+          "status": "utlopt"
+        }
+      }
+    },
+    {
+      "nr": 6,
+      "type": "emisjon",
+      "dato": "2025-12-15",
+      "emisjon": {
+        "beslutningsdato": "2025-11-25",
+        "tegningsfrist": "2025-12-10",
+        "meldt_foretaksregisteret": "2025-12-11",
+        "kurs": 2,
+        "innskudd": "penger",
+        "tegninger": [
+          {
+            "aksjeeier": "ola",
+            "antall": 19000,
+            "aksjer": "360001-379000"
+          },
+          {
+            "aksjeeier": "kari",
+            "antall": 12000,
+            "aksjer": "379001-391000"
+          },
+          {
+            "aksjeeier": "holding",
+            "antall": 5000,
+            "aksjer": "391001-396000"
+          }
+        ]
+      }
+    },
+    {
+      "nr": 7,
+      "type": "fullmakt",
+      "dato": "2026-01-10",
+      "fullmakt": {
+        "id": "EGNE-2026",
+        "type": "egne_aksjer",
+        "beslutningsdato": "2026-01-05",
+        "utloper": "2027-06-30",
+        "maks_palydende": 5000,
+        "min_pris": 0.5,
+        "maks_pris": 5
+      }
+    },
+    {
+      "nr": 8,
+      "type": "overdragelse",
+      "dato": "2026-02-01",
+      "overdragelse": {
+        "fra": "kari",
+        "til": "selskapet",
+        "aksjer": "250001-260000",
+        "grunnlag": "salg",
+        "vederlag_per_aksje": 2.5,
+        "forkjopsrett": {
+          "status": "frafalt",
+          "merknad": "Alle aksjeeiere har skriftlig gitt avkall"
+        },
+        "fullmakt": "EGNE-2026"
+      }
+    }
+  ]
+}
