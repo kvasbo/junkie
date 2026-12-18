@@ -84,7 +84,6 @@ exclude:
   - README.md
   - agents.md
   - bin/
-  - aksjebok/
   - vendor/
   - node_modules/
   - .ruby-version

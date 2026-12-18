@@ -8,6 +8,3 @@ _site/
 .env
 .DS_Store
 .wrangler/
-
-# Go-programmet aksjebok
-/aksjebok/aksjebok
